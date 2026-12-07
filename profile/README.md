@@ -6,7 +6,7 @@ Three named agents read every customer and competitor signal your company alread
 
 - **[Chorus](https://hyperorbit.ai/platform/chorus)**, the voice-of-customer agent, reads reviews, tickets, calls, chat and surveys every night and clusters them into ranked themes with the accounts and ARR attached.
 - **[Recon](https://hyperorbit.ai/platform/recon)**, the competitive intelligence agent, sweeps competitor sites, changelogs, pricing pages and reviews every day, scores each move and drafts the battlecard.
-- **[Atlas](https://hyperorbit.ai/platform/atlas)** (beta), the account intelligence agent, turns both into a health score and churn risk per account.
+- **[Atlas](https://hyperorbit.ai/platform/atlas)**, the account intelligence agent, turns both into a health score and churn risk per account.
 - **[Signal Desk](https://hyperorbit.ai/platform/signal-desk)** is one question box across all three. Every answer cites its sources.
 
 [76 connectors](https://hyperorbit.ai/integrations) cover calls, chat, CRM, support, reviews, surveys and product analytics. [Starter is free](https://hyperorbit.ai/pricing); Enterprise is priced to the sources you connect, never to seats.
